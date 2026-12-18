@@ -1,6 +1,6 @@
 # bot-v3 — trade history
 
-**20 closed trades · net -0.8710 USDT · winrate 25%** (after fees, demo)
+**21 closed trades · net -0.9417 USDT · winrate 24%** (after fees, demo)
 
 | # | symbol | epoch | qty | entry | exit | net PnL | exit reason | closed (UTC) |
 |---|---|---|---|---|---|---|---|---|
@@ -24,3 +24,4 @@
 | 18 | XRPUSDT | v3-donchian | 5.4 | 0.9607 | 0.9434 | -0.1002 | UNKNOWN | 2026-12-01T22:45 |
 | 19 | XRPUSDT | v3-donchian | 6.8 | 0.7606 | 0.7803 | +0.1293 | UNKNOWN | 2026-12-09T03:30 |
 | 20 | XRPUSDT | v3-donchian | 6.3 | 0.814 | 0.7979 | -0.1079 | UNKNOWN | 2026-12-10T08:50 |
+| 21 | XRPUSDT | v3-donchian | 6.6 | 0.7844 | 0.7747 | -0.0707 | UNKNOWN | 2026-12-12T23:15 |

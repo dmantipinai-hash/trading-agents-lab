@@ -1,6 +1,6 @@
 # bot-v1 — trade history
 
-**816 closed trades · net -3.2059 USDT · winrate 41%** (after fees, demo)
+**861 closed trades · net -3.3133 USDT · winrate 41%** (after fees, demo)
 
 | # | symbol | epoch | qty | entry | exit | net PnL | exit reason | closed (UTC) |
 |---|---|---|---|---|---|---|---|---|
@@ -820,5 +820,50 @@
 | 814 | ADAUSDT | v4-vol | 41.0 | 0.1245 | 0.1232 | -0.0594 | UNKNOWN | 2026-12-11T14:45 |
 | 815 | ADAUSDT | v4-vol | 42.0 | 0.123 | 0.124 | +0.0397 | UNKNOWN | 2026-12-11T15:40 |
 | 816 | ADAUSDT | v4-vol | 41.0 | 0.124 | 0.1239 | -0.0083 | SESSION-END | 2026-12-11T15:45 |
+| 817 | ADAUSDT | v4-vol | 41.0 | 0.1246 | 0.1239 | -0.0329 | UNKNOWN | 2026-12-11T16:45 |
+| 818 | ADAUSDT | v4-vol | 41.0 | 0.1252 | 0.1258 | +0.0184 | SESSION-END | 2026-12-11T17:45 |
+| 819 | ADAUSDT | v4-vol | 41.0 | 0.1251 | 0.1251 | -0.0062 | UNKNOWN | 2026-12-12T12:15 |
+| 820 | ADAUSDT | v4-vol | 41.0 | 0.1251 | 0.125 | -0.0103 | SESSION-END | 2026-12-12T12:45 |
+| 821 | ADAUSDT | v4-vol | 41.0 | 0.1249 | 0.1251 | +0.0020 | SESSION-END | 2026-12-12T13:45 |
+| 822 | ADAUSDT | v4-vol | 41.0 | 0.1255 | 0.126 | +0.0162 | UNKNOWN | 2026-12-12T14:45 |
+| 823 | ADAUSDT | v4-vol | 41.0 | 0.1257 | 0.1259 | +0.0020 | UNKNOWN | 2026-12-12T15:45 |
+| 824 | ADAUSDT | v4-vol | 41.0 | 0.1258 | 0.1253 | -0.0267 | UNKNOWN | 2026-12-12T16:45 |
+| 825 | ADAUSDT | v4-vol | 41.0 | 0.125 | 0.1247 | -0.0185 | UNKNOWN | 2026-12-12T17:45 |
+| 826 | ADAUSDT | v4-vol | 41.0 | 0.1234 | 0.1235 | -0.0020 | UNKNOWN | 2026-12-13T12:15 |
+| 827 | ADAUSDT | v4-vol | 41.0 | 0.1234 | 0.1236 | +0.0021 | UNKNOWN | 2026-12-13T12:45 |
+| 828 | ADAUSDT | v4-vol | 41.0 | 0.1233 | 0.1241 | +0.0286 | UNKNOWN | 2026-12-13T13:45 |
+| 829 | ADAUSDT | v4-vol | 41.0 | 0.124 | 0.1237 | -0.0184 | SESSION-END | 2026-12-13T14:45 |
+| 830 | ADAUSDT | v4-vol | 41.0 | 0.1236 | 0.124 | +0.0103 | UNKNOWN | 2026-12-13T15:45 |
+| 831 | ADAUSDT | v4-vol | 41.0 | 0.1235 | 0.1231 | -0.0225 | SESSION-END | 2026-12-13T16:45 |
+| 832 | ADAUSDT | v4-vol | 41.0 | 0.1233 | 0.1237 | +0.0103 | UNKNOWN | 2026-12-13T17:45 |
+| 833 | ADAUSDT | v4-vol | 42.0 | 0.123 | 0.1231 | -0.0001 | UNKNOWN | 2026-12-14T12:21 |
+| 834 | ADAUSDT | v4-vol | 42.0 | 0.1231 | 0.1232 | -0.0021 | SESSION-END | 2026-12-14T12:45 |
+| 835 | ADAUSDT | v4-vol | 41.0 | 0.1233 | 0.124 | +0.0226 | UNKNOWN | 2026-12-14T13:45 |
+| 836 | ADAUSDT | v4-vol | 41.0 | 0.1236 | 0.1236 | -0.0042 | UNKNOWN | 2026-12-14T14:45 |
+| 837 | ADAUSDT | v4-vol | 41.0 | 0.1236 | 0.1233 | -0.0184 | SESSION-END | 2026-12-14T15:45 |
+| 838 | ADAUSDT | v4-vol | 42.0 | 0.1228 | 0.1215 | -0.0588 | UNKNOWN | 2026-12-14T16:45 |
+| 839 | ADAUSDT | v4-vol | 42.0 | 0.1212 | 0.1211 | -0.0104 | UNKNOWN | 2026-12-14T17:45 |
+| 840 | ADAUSDT | v4-vol | 42.0 | 0.1204 | 0.1204 | -0.0056 | TIME | 2026-12-15T12:15 |
+| 841 | ADAUSDT | v4-vol | 42.0 | 0.1204 | 0.1214 | +0.0382 | UNKNOWN | 2026-12-15T12:29 |
+| 842 | ADAUSDT | v4-vol | 42.0 | 0.1224 | 0.1225 | +0.0003 | UNKNOWN | 2026-12-15T12:45 |
+| 843 | ADAUSDT | v4-vol | 42.0 | 0.1214 | 0.1224 | +0.0382 | UNKNOWN | 2026-12-15T13:35 |
+| 844 | ADAUSDT | v4-vol | 42.0 | 0.1224 | 0.1222 | -0.0123 | UNKNOWN | 2026-12-15T13:45 |
+| 845 | ADAUSDT | v4-vol | 42.0 | 0.1216 | 0.1212 | -0.0206 | UNKNOWN | 2026-12-15T14:45 |
+| 846 | ADAUSDT | v4-vol | 43.0 | 0.1193 | 0.1203 | +0.0409 | UNKNOWN | 2026-12-15T15:22 |
+| 847 | ADAUSDT | v4-vol | 43.0 | 0.1201 | 0.1201 | -0.0039 | UNKNOWN | 2026-12-15T15:45 |
+| 848 | ADAUSDT | v4-vol | 42.0 | 0.1203 | 0.1213 | +0.0400 | UNKNOWN | 2026-12-15T16:22 |
+| 849 | ADAUSDT | v4-vol | 42.0 | 0.1212 | 0.1206 | -0.0290 | SESSION-END | 2026-12-15T16:45 |
+| 850 | ADAUSDT | v4-vol | 42.0 | 0.1208 | 0.1207 | -0.0098 | SESSION-END | 2026-12-15T17:45 |
+| 851 | ADAUSDT | v4-vol | 43.0 | 0.1194 | 0.1195 | -0.0013 | UNKNOWN | 2026-12-16T12:15 |
+| 852 | ADAUSDT | v4-vol | 43.0 | 0.1194 | 0.1193 | -0.0099 | UNKNOWN | 2026-12-16T12:16 |
+| 853 | ADAUSDT | v4-vol | 43.0 | 0.1192 | 0.1202 | +0.0409 | UNKNOWN | 2026-12-16T12:32 |
+| 854 | ADAUSDT | v4-vol | 43.0 | 0.12 | 0.1201 | -0.0014 | UNKNOWN | 2026-12-16T12:45 |
+| 855 | ADAUSDT | v4-vol | 43.0 | 0.1193 | 0.1196 | +0.0090 | UNKNOWN | 2026-12-16T13:45 |
+| 856 | ADAUSDT | v4-vol | 43.0 | 0.1195 | 0.119 | -0.0271 | UNKNOWN | 2026-12-16T14:45 |
+| 857 | ADAUSDT | v4-vol | 43.0 | 0.1192 | 0.1177 | -0.0701 | UNKNOWN | 2026-12-16T15:40 |
+| 858 | ADAUSDT | v4-vol | 43.0 | 0.1177 | 0.1179 | +0.0030 | UNKNOWN | 2026-12-16T15:45 |
+| 859 | ADAUSDT | v4-vol | 43.0 | 0.1175 | 0.1171 | -0.0227 | UNKNOWN | 2026-12-16T16:45 |
+| 860 | ADAUSDT | v4-vol | 44.0 | 0.1173 | 0.1175 | +0.0049 | UNKNOWN | 2026-12-16T17:45 |
+| 861 | ADAUSDT | v4-vol | 39.0 | 0.1298 | 0.1302 | +0.0100 | UNKNOWN | 2026-12-17T12:15 |
 
 *Note: the v1 epoch is the bot's first two days on XRPUSDT (archived session-end variant) before it moved to ADAUSDT.*
