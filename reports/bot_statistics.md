@@ -1,15 +1,15 @@
 # Bot statistics — per-epoch aggregates (demo, anonymized)
 
-Source: `closed_trades_anonymized.csv` (1642 closed trades, 2026-09-16 → 2026-12-17 UTC).
+Source: `closed_trades_anonymized.csv` (1748 closed trades, 2026-09-16 → 2026-12-25 UTC).
 Net PnL is after fees, USDT. Epoch = a distinct parameter/strategy generation; statistics never mix epochs.
 
 ## Per-bot summary
 
 | bot | strategy | trades | net PnL | winrate | report |
 |---|---|---|---|---|---|
-| **bot-v1** | lazy market-maker | 861 | **-3.3133** | 41% | [bot-v1_trades.md](bot-v1_trades.md) |
-| **bot-v2** | hybrid mean-reversion | 750 | **-4.1530** | 61% | [bot-v2_trades.md](bot-v2_trades.md) |
-| **bot-v3** | Donchian breakout | 21 | **-0.9417** | 24% | [bot-v3_trades.md](bot-v3_trades.md) |
+| **bot-v1** | lazy market-maker | 912 | **-3.7242** | 40% | [bot-v1_trades.md](bot-v1_trades.md) |
+| **bot-v2** | hybrid mean-reversion | 802 | **-4.0848** | 62% | [bot-v2_trades.md](bot-v2_trades.md) |
+| **bot-v3** | Donchian breakout | 24 | **-0.5315** | 29% | [bot-v3_trades.md](bot-v3_trades.md) |
 | *unattributed* | settled outside bot sessions | 10 | *+0.5429* | 80% | — (in CSV) |
 
 ## Per-epoch detail
@@ -21,12 +21,12 @@ Net PnL is after fees, USDT. Epoch = a distinct parameter/strategy generation; s
 | DOGEUSDT | v2-hybrid | 12 | +0.0216 | +0.2592 | 83% |
 | ADAUSDT | v1-revival | 35 | +0.0068 | +0.2391 | 57% |
 | DOGEUSDT | v4-vol | 107 | -0.0026 | -0.2773 | 63% |
-| ADAUSDT | v4-vol | 807 | -0.0043 | -3.4767 | 40% |
+| ADAUSDT | v4-vol | 858 | -0.0045 | -3.8876 | 39% |
 | ENAUSDT | v2-hybrid | 5 | +0.0388 | +0.1940 | 100% |
-| ENAUSDT | v2-ena | 631 | -0.0066 | -4.1596 | 61% |
-| XRPUSDT | v3-donchian | 21 | -0.0448 | -0.9417 | 24% |
+| ENAUSDT | v2-ena | 683 | -0.0060 | -4.0914 | 61% |
+| XRPUSDT | v3-donchian | 24 | -0.0221 | -0.5315 | 29% |
 
-Total: 1642 trades, net ≈ **-7.87 USDT** across the live demo window.
+Total: 1748 trades, net ≈ **-7.80 USDT** across the live demo window.
 
 ## Reading guide
 
